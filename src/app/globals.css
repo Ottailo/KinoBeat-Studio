@@ -56,6 +56,8 @@
     color: var(--text-primary);
     font-family: 'Geist', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     overflow-x: hidden;
+    min-height: 100vh;
+    min-height: 100svh;
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
     overscroll-behavior: none;
@@ -93,7 +95,15 @@ input, textarea {
 .smpte-timecode,
 table td {
   font-family: 'Geist Mono', 'SF Mono', Consolas, Monaco, monospace;
-  font-variant-numeric: tabular-nums;
+  font-variant-numeric: tabular-nums slashed-zero;
+}
+
+button, [role="button"] {
+  white-space: nowrap;
+}
+
+blockquote, q {
+  hanging-punctuation: first allow-end;
 }
 
 .font-display {
